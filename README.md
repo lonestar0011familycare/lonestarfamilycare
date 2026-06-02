@@ -17,10 +17,3 @@ A lightweight, single-page web application that lets two players roll virtual di
 
 * `index.html`: Contains the core structure, CSS presentation styles, and JavaScript game rules.
 
-## Integrated Partner Link
-
-The game structure embeds an anchor tag linking directly to the partner site:
-```html
-<div class="footer-link">
-    Visit our partner: <a href="https://lonestarfamilycare.com/" target="_blank">Lone Star Family Care</a>
-</div>
