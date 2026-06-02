@@ -12,7 +12,7 @@ A lightweight, single-page web application that lets two players roll virtual di
 * **Unicode Visuals:** Displays crisp dice faces (⚀ to ⚅) without loading heavy external image assets.
 * **Winner Alerts:** Color-coded status updates immediately reveal Player 1 Wins, Player 2 Wins, or It's a Tie.
 * **Partner Integration:** Includes a dedicated promotional footer link to [https://lonestarfamilycare.com/](https://lonestarfamilycare.com/).
-
+ 
 ## File Structure
 
 * `index.html`: Contains the core structure, CSS presentation styles, and JavaScript game rules.
